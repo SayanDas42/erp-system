@@ -1,6 +1,6 @@
-package com.sayan.erp_system.healthcheck.internal.controller;
+package com.sayan.erp_system.healthcheck.controllers;
 
-import com.sayan.erp_system.healthcheck.internal.HealthCheckService;
+import com.sayan.erp_system.healthcheck.services.HealthCheckService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;

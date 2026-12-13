@@ -1,4 +1,4 @@
-package com.sayan.erp_system.healthcheck.internal;
+package com.sayan.erp_system.healthcheck.services;
 
 import org.springframework.stereotype.Service;
 
